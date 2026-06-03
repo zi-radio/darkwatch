@@ -1,0 +1,47 @@
+project:
+  name: "DarkWatch"
+  version: "0.1.0"
+
+targets:
+  organizations: []
+  keywords_drop: []
+  keywords_leak: []
+  keywords_crypto: []
+
+telegram:
+  api_id: 0
+  api_hash: ""
+  phone: ""
+  session_file: "data/tg_session.session"
+  channels: []
+
+clearnet:
+  scrape_interval_minutes: 30
+  use_playwright: true
+  proxy_list: []
+  forums: []
+
+darknet:
+  scrape_interval_minutes: 60
+  tor_proxy: "socks5://127.0.0.1:9050"
+  onion_sites: []
+
+crypto:
+  etherscan_api_key: ""
+  tron_api_key: ""
+  solana_rpc: "https://api.mainnet-beta.solana.com"
+  scan_interval_minutes: 30
+  watch_addresses: []
+
+database:
+  path: "data/darkwatch.db"
+
+alerting:
+  telegram_bot_token: ""
+  telegram_chat_id: ""
+  enable_windows_toast: true
+
+web:
+  host: "127.0.0.1"
+  port: 8080
+  debug: true
